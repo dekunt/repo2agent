@@ -1,5 +1,7 @@
 # repo2agent
 
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
 <!-- repo2agent:score:start -->
 ![Agent Ready Score](https://img.shields.io/badge/agent_ready-100%2F100-brightgreen)
 <!-- repo2agent:score:end -->
