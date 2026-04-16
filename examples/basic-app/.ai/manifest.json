@@ -1,0 +1,38 @@
+{
+  "scannedAt": "2026-04-16T08:21:02.376Z",
+  "rootDir": "/Users/dekun/mine/projects/repo2agent/examples/basic-app",
+  "repoName": "basic-app",
+  "projectType": "application",
+  "packageManager": "npm",
+  "languages": [
+    "Markdown",
+    "TypeScript"
+  ],
+  "frameworks": [
+    "React",
+    "Vite"
+  ],
+  "importantPaths": [
+    "docs",
+    "src"
+  ],
+  "commands": [
+    "npm run build  # vite build",
+    "npm run dev  # vite",
+    "npm run test  # node --test"
+  ],
+  "infraFiles": [],
+  "readmeFiles": [
+    "README.md"
+  ],
+  "testPaths": [],
+  "packageJsonName": "basic-app",
+  "packageJsonDescription": "Example app for repo2agent.",
+  "hasGitHubActions": false,
+  "packageScripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "workspaces": null
+}

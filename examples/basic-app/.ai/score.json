@@ -1,0 +1,117 @@
+{
+  "score": 75,
+  "maxScore": 100,
+  "grade": "B",
+  "color": "green",
+  "passedCount": 10,
+  "totalChecks": 14,
+  "summary": "75/100 (B)",
+  "badgeUrl": "https://img.shields.io/badge/agent_ready-75%2F100-green",
+  "badgeMarkdown": "![Agent Ready Score](https://img.shields.io/badge/agent_ready-75%2F100-green)",
+  "suggestions": [
+    "Add a LICENSE file so adopters know the usage terms immediately.",
+    "Add a GitHub Actions workflow so contributors trust that changes are validated.",
+    "Add CONTRIBUTING.md with local development and pull request expectations.",
+    "Add CODE_OF_CONDUCT.md to show that the project is ready for broader community participation."
+  ],
+  "checks": [
+    {
+      "id": "readme",
+      "label": "README",
+      "weight": 10,
+      "passed": true,
+      "suggestion": "Add a README with quick start, demo output, and clear positioning."
+    },
+    {
+      "id": "license",
+      "label": "License",
+      "weight": 8,
+      "passed": false,
+      "suggestion": "Add a LICENSE file so adopters know the usage terms immediately."
+    },
+    {
+      "id": "description",
+      "label": "Package description",
+      "weight": 5,
+      "passed": true,
+      "suggestion": "Add a concise repository or package description."
+    },
+    {
+      "id": "commands",
+      "label": "Common commands",
+      "weight": 8,
+      "passed": true,
+      "suggestion": "Expose at least a couple of common commands for build, dev, or test workflows."
+    },
+    {
+      "id": "important-paths",
+      "label": "Important paths",
+      "weight": 8,
+      "passed": true,
+      "suggestion": "Use recognizable directories like src, app, packages, or tests to make repo navigation obvious."
+    },
+    {
+      "id": "stack-detection",
+      "label": "Stack detection",
+      "weight": 5,
+      "passed": true,
+      "suggestion": "Use standard manifest files and file extensions so tools can infer the stack accurately."
+    },
+    {
+      "id": "tests",
+      "label": "Tests",
+      "weight": 12,
+      "passed": true,
+      "suggestion": "Add tests or at least a runnable test script."
+    },
+    {
+      "id": "ci",
+      "label": "CI workflow",
+      "weight": 8,
+      "passed": false,
+      "suggestion": "Add a GitHub Actions workflow so contributors trust that changes are validated."
+    },
+    {
+      "id": "contributing",
+      "label": "Contributing guide",
+      "weight": 5,
+      "passed": false,
+      "suggestion": "Add CONTRIBUTING.md with local development and pull request expectations."
+    },
+    {
+      "id": "code-of-conduct",
+      "label": "Code of conduct",
+      "weight": 4,
+      "passed": false,
+      "suggestion": "Add CODE_OF_CONDUCT.md to show that the project is ready for broader community participation."
+    },
+    {
+      "id": "claude-md",
+      "label": "CLAUDE.md",
+      "weight": 7,
+      "passed": true,
+      "suggestion": "Generate CLAUDE.md so agent workflows have a repo-specific starting point."
+    },
+    {
+      "id": "agents-md",
+      "label": "AGENTS.md",
+      "weight": 7,
+      "passed": true,
+      "suggestion": "Generate AGENTS.md so multi-agent tools know how to route work."
+    },
+    {
+      "id": "copilot-instructions",
+      "label": "Copilot instructions",
+      "weight": 7,
+      "passed": true,
+      "suggestion": "Generate .github/copilot-instructions.md so GitHub-native agents get repository instructions."
+    },
+    {
+      "id": "architecture-summary",
+      "label": "Architecture summary",
+      "weight": 6,
+      "passed": true,
+      "suggestion": "Generate docs/ARCHITECTURE.md so humans and agents can ramp without re-scanning the tree."
+    }
+  ]
+}

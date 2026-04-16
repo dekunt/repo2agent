@@ -1,0 +1,24 @@
+{
+  "name": "repo2agent",
+  "version": "0.2.0",
+  "description": "Turn any repository into an AI coding agent-ready workspace in seconds.",
+  "type": "module",
+  "bin": {
+    "repo2agent": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./src/cli.js init . --print",
+    "score": "node ./src/cli.js score ."
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "claude-code",
+    "copilot",
+    "codex",
+    "developer-tools",
+    "github"
+  ],
+  "license": "MIT"
+}
